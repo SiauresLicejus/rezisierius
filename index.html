@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Režisierius · Šiaurės licėjus</title>
+<meta name="description" content="Kalėdinis Šiaurės licėjaus spektaklis „Režisierius“. Trukmė 1,5 val.">
+<meta name="theme-color" content="#074C58">
+<meta property="og:title" content="Režisierius">
+<meta property="og:description" content="Jie dar nežino, ką jis gali. Kalėdinis Šiaurės licėjaus spektaklis.">
+<meta property="og:image" content="assets/plakatas.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..700;1,14..32,300..600&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+:root{
+  --bg:#074C58; --ink:#F4FAFA; --muted:rgba(244,250,250,.66); --rule:rgba(244,250,250,.18);
+  --mint:#A7DBCF; --mint-2:#74CAB5; --deep:#001E31;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);
+  line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:0 24px}
+
+/* poster */
+.poster{position:relative;max-width:560px;margin:0 auto}
+.poster img{display:block;width:100%;height:auto}
+.poster::after{content:"";position:absolute;inset:auto 0 0 0;height:32%;
+  background:linear-gradient(to bottom,transparent,var(--bg))}
+
+/* title */
+header{padding:8px 0 40px;margin-top:-56px;position:relative;z-index:1}
+.kicker{font-size:14px;letter-spacing:.02em;color:var(--muted)}
+h1{font-weight:650;font-size:clamp(52px,16vw,84px);line-height:.95;letter-spacing:-.055em;
+  text-transform:lowercase;margin:6px 0 20px}
+.facts{display:flex;gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts div{flex:1;padding:14px 0}
+.facts div+div{border-left:1px solid var(--rule);padding-left:16px}
+.facts dt{font-size:13px;color:var(--muted)}
+.facts dd{font-size:17px;font-weight:550;letter-spacing:-.01em}
+
+/* sections */
+section{padding:8px 0 44px}
+h2{font-size:14px;font-weight:550;color:var(--muted);letter-spacing:.02em;text-transform:lowercase;margin-bottom:14px}
+.lead{font-size:21px;line-height:1.5;letter-spacing:-.015em;font-weight:400}
+.lead + p{margin-top:16px}
+p{color:rgba(244,250,250,.88)}
+.turn{font-style:italic;color:var(--ink)}
+
+/* quote */
+blockquote{padding:8px 0 8px}
+blockquote p{font-size:clamp(24px,6.6vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.35;color:var(--ink)}
+blockquote p::after{content:"";display:block;width:62%;height:2px;margin-top:14px;border-radius:2px;
+  background:var(--mint);transform:rotate(-1.4deg);transform-origin:left}
+blockquote cite{display:block;margin-top:18px;font-style:normal;font-size:15px;color:var(--muted)}
+
+
+/* programme */
+.programme ol{list-style:none;counter-reset:n;border-top:1px solid var(--rule)}
+.programme li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;column-gap:8px;
+  padding:16px 0;border-bottom:1px solid var(--rule)}
+.programme li::before{content:counter(n);grid-row:1 / span 3;font-size:14px;color:var(--muted);
+  font-variant-numeric:tabular-nums;padding-top:2px}
+.who{font-size:14px;color:var(--muted);letter-spacing:.005em}
+.song{font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.25;margin-top:2px}
+.by{font-size:15px;color:rgba(244,250,250,.74)}
+.live{font-style:normal;font-size:12px;font-weight:550;letter-spacing:.02em;color:var(--deep);background:var(--mint);
+  border:0;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:3px}
+
+footer{padding:40px 0 calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.logo{width:150px;height:auto;color:var(--ink)}
+footer small{font-size:13px;color:var(--muted);text-align:right}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <img src="assets/plakatas.webp" width="1055" height="1491"
+       alt="Berniukas scenoje žiūri į prožektorių. Užrašas: Jie dar nežino, ką jis gali.">
+</div>
+
+<main class="wrap">
+  <header>
+    <p class="kicker">Šiaurės licėjaus kalėdinis spektaklis</p>
+    <h1>Režisierius</h1>
+    <dl class="facts">
+      <div><dt>pradžia</dt><dd>19:00</dd></div>
+      <div><dt>trukmė</dt><dd>~1,5 val.</dd></div>
+      <div><dt>pasirodymai</dt><dd>18</dd></div>
+    </dl>
+  </header>
+
+  <section>
+    <h2>apie spektaklį</h2>
+    <p class="lead">Kai mokykloje paskelbiama, kad šiemet Kalėdų renginio nebus, vienas mokinys nusprendžia, kad taip tiesiog negali būti.</p>
+    <p>Kupinas ambicijų, bet neturintis nei patirties, nei komandos, nei aiškaus plano, jis ryžtasi imtis to, ko dar niekada nėra daręs – tapti režisieriumi. Tačiau ar užtenka didelės svajonės, kad ja patikėtų ir kiti?</p>
+    <p class="turn" style="margin-top:16px">Galbūt kartais svarbiausia ne tai, kaip pasikeisti, kad taptume verti kitų pripažinimo, o kaip išmokti pažvelgti į save ir pasaulį kitomis akimis.</p>
+  </section>
+
+  <section class="programme">
+    <h2>programa</h2>
+    <ol>
+      <li><span class="who">Intro</span><span class="song">Stuku stuku <em class="live">gyvai</em></span><span class="by">Gabrielė Vilkickytė</span></li>
+      <li><span class="who">9 kl. Nordų</span><span class="song">Nepyk <em class="live">gyvai</em></span><span class="by">Mesh</span></li>
+      <li><span class="who">6 kl. Šiaurės ašigalio</span><span class="song">Laužai</span><span class="by">Hiperbolė</span></li>
+      <li><span class="who">8 kl. Vega žvaigždės</span><span class="song">Oda</span><span class="by">Solo ansamblis</span></li>
+      <li><span class="who">7 kl. H. K. Anderseno</span><span class="song">Žiedai žiedai <em class="live">gyvai</em></span><span class="by">Monika Liu</span></li>
+      <li><span class="who">6 kl. Šiaurės elnių</span><span class="song">Sudijo</span><span class="by">Kamanių šilelis</span></li>
+      <li><span class="who">8 kl. Šiaurės vėjų ir 9 kl. Polario</span><span class="song">Stolkeris</span><span class="by">Abudu</span></li>
+      <li><span class="who">8 kl. Poliarinių lapių</span><span class="song">Chemija</span><span class="by">Free Finga</span></li>
+      <li><span class="who">5 kl. Šiaurės Toro</span><span class="song">Ragana</span><span class="by">Lover</span></li>
+      <li><span class="who">6 kl. Išmintingųjų haskių</span><span class="song">Apelsinas</span><span class="by">Jauti</span></li>
+      <li><span class="who">10 kl. Astridos Lindgren</span><span class="song">Liūdna</span><span class="by">Free Finga</span></li>
+      <li><span class="who">5 kl. Hygge ir 5 kl. Iglu</span><span class="song">Pasaka be galo <em class="live">gyvai</em></span><span class="by">Saulius Prūsaitis</span></li>
+      <li><span class="who">10 kl. Šiaurės pašvaistės</span><span class="song">You got style</span><span class="by">Skamp</span></li>
+      <li><span class="who">7 kl. Šiaurinės žvaigždės</span><span class="song">Šokim šokim</span><span class="by">Superkoloritas</span></li>
+      <li><span class="who">5 kl. Šilta šiaurė</span><span class="song">Vėjo baladė <em class="live">gyvai</em></span><span class="by">Hiperbolė</span></li>
+      <li><span class="who">7 kl. Baltojo briedžio</span><span class="song">Beržas</span><span class="by">Baranauskas</span></li>
+      <li><span class="who">11–12 kl.</span><span class="song">Tavo svajonė <em class="live">gyvai</em></span><span class="by">Andrius Mamontovas</span></li>
+      <li><span class="who">Finalas</span><span class="song">Vietos pasauly! <em class="live">gyvai</em></span><span class="by">Abudu</span></li>
+    </ol>
+  </section>
+
+  <blockquote>
+    <p>„Tikroji atradimų kelionė yra ne ieškoti naujų kraštovaizdžių, o turėti naujas akis.“</p>
+    <cite>— Marcel Proust</cite>
+  </blockquote>
+
+  <footer>
+    <svg class="logo" role="img" aria-label="Šiaurės licėjus" viewBox="0 0 106 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M66.9265 17.3677L83.2703 1.17578" stroke="currentColor" stroke-width="1.8719" stroke-linecap="round"/>
+<path d="M61.1489 44.7933L83.2706 1.17578" stroke="currentColor" stroke-width="1.8719" stroke-linecap="round"/>
+<path d="M77.6565 39.4231L83.2701 1.17578" stroke="currentColor" stroke-width="1.8719" stroke-linecap="round"/>
+<path d="M93.7552 28.6847L83.2705 1.17578" stroke="currentColor" stroke-width="1.8719" stroke-linecap="round"/>
+<path d="M104.733 17.5321L83.2705 1.17578" stroke="currentColor" stroke-width="1.8719" stroke-linecap="round"/>
+<path d="M3.52589 21.6023C1.35816 21.6023 0.0231548 20.4118 -0.0561523 18.3879H1.55643C1.6093 19.4858 2.37593 20.2002 3.49945 20.2002C4.45114 20.2002 5.05916 19.6843 5.05916 18.8906C5.05916 18.2556 4.66263 17.8059 3.86955 17.5545L2.24376 17.0519C0.882316 16.6286 0.181769 15.782 0.181769 14.5518C0.181769 12.8983 1.50356 11.6813 3.30119 11.6813C5.21778 11.6813 6.52634 12.8321 6.63209 14.5782H5.01951C4.92698 13.6655 4.27931 13.0835 3.32762 13.0835C2.52133 13.0835 1.87366 13.639 1.87366 14.3534C1.87366 14.9486 2.23054 15.3322 2.99717 15.5703L4.55688 16.0465C6.01085 16.4963 6.73783 17.4355 6.73783 18.8377C6.73783 20.4118 5.34995 21.6023 3.52589 21.6023ZM2.69316 11.1125L0.935188 8.87695H2.48168L3.35406 10.0939L4.23965 8.87695H5.75971L4.01495 11.1125H2.69316Z" fill="currentColor"/>
+<path d="M8.43901 21.4039V11.8797H10.0252V21.4039H8.43901Z" fill="currentColor"/>
+<path d="M11.3675 21.4039L15.2403 11.8797H16.9454L20.7786 21.4039H19.0338L18.1747 19.1948H13.9846L13.1122 21.4039H11.3675ZM14.5266 17.7926H17.6328L16.0863 13.811L14.5266 17.7926Z" fill="currentColor"/>
+<path d="M25.3204 21.6023C23.113 21.6023 21.6987 20.2134 21.6987 18.0572V11.8797H23.2848V17.9911C23.2848 19.2874 24.0911 20.1208 25.3204 20.1208C26.5497 20.1208 27.3427 19.2874 27.3427 17.9911V11.8797H28.9421V18.0572C28.9421 20.2134 27.5146 21.6023 25.3204 21.6023Z" fill="currentColor"/>
+<path d="M31.0973 21.4039V11.8797H34.9966C36.9661 11.8797 38.1953 12.9644 38.1953 14.6841C38.1953 16.1656 37.2965 17.1577 35.8029 17.4223L38.4465 21.4039H36.5695L33.992 17.4884H32.6835V21.4039H31.0973ZM32.6835 16.0201H34.9966C35.9615 16.0201 36.5695 15.5174 36.5695 14.6841C36.5695 13.8507 35.9879 13.3613 34.9966 13.3613H32.6835V16.0201Z" fill="currentColor"/>
+<path d="M39.9796 21.4039V11.8797H46.0995V13.3613H41.5658V15.8217H45.28V17.29H41.5658V19.9224H46.0995V21.4039H39.9796Z" fill="currentColor"/>
+<path d="M50.7142 21.6023C48.5464 21.6023 47.2114 20.4118 47.1321 18.3879H48.7447C48.7976 19.4858 49.5642 20.2002 50.6877 20.2002C51.6394 20.2002 52.2475 19.6843 52.2475 18.8906C52.2475 18.2556 51.8509 17.8059 51.0578 17.5545L49.432 17.0519C48.0706 16.6286 47.3701 15.782 47.3701 14.5518C47.3701 12.8983 48.6918 11.6813 50.4895 11.6813C52.4061 11.6813 53.7146 12.8321 53.8204 14.5782H52.2078C52.1153 13.6655 51.4676 13.0835 50.5159 13.0835C49.7096 13.0835 49.0619 13.639 49.0619 14.3534C49.0619 14.9486 49.4188 15.3322 50.1855 15.5703L51.7452 16.0465C53.1991 16.4963 53.9261 17.4355 53.9261 18.8377C53.9261 20.4118 52.5382 21.6023 50.7142 21.6023Z" fill="currentColor"/>
+<path d="M0.498998 36.8971V27.3729H2.08514V35.4156H6.60565V36.8971H0.498998Z" fill="currentColor"/>
+<path d="M8.03886 36.8971V27.3729H9.625V36.8971H8.03886Z" fill="currentColor"/>
+<path d="M16.3049 37.0955C13.4366 37.0955 11.401 35.032 11.401 32.135C11.401 29.2116 13.4234 27.1745 16.3049 27.1745C18.5916 27.1745 20.3495 28.4709 20.7329 30.4551H19.041C18.737 29.3571 17.6531 28.656 16.2917 28.656C14.3619 28.656 13.0268 30.0847 13.0268 32.135C13.0268 34.1589 14.3883 35.614 16.2917 35.614C17.7324 35.614 18.8031 34.8468 19.1203 33.5769H20.799C20.4024 35.733 18.6709 37.0955 16.3049 37.0955Z" fill="currentColor"/>
+<path d="M22.5377 36.8971V27.3729H28.6576V28.8545H24.1239V31.3149H27.8381V32.7832H24.1239V35.4156H28.6576V36.8971H22.5377Z" fill="currentColor"/>
+<path d="M29.756 35.442C29.9146 35.4685 30.0865 35.4817 30.2979 35.4817C31.5536 35.4817 32.1485 34.8335 32.1485 33.4578V27.3729H33.7478V33.7224C33.7478 35.7727 32.5318 36.9632 30.4433 36.9632C30.2319 36.9632 30.0072 36.9368 29.756 36.8971V35.442Z" fill="currentColor"/>
+<path d="M39.4578 37.0955C37.2504 37.0955 35.8361 35.7066 35.8361 33.5504V27.3729H37.4223V33.4843C37.4223 34.7806 38.2286 35.614 39.4578 35.614C40.6871 35.614 41.4802 34.7806 41.4802 33.4843V27.3729H43.0795V33.5504C43.0795 35.7066 41.652 37.0955 39.4578 37.0955Z" fill="currentColor"/>
+<path d="M48.2229 37.0955C46.0552 37.0955 44.7202 35.905 44.6409 33.8811H46.2535C46.3063 34.979 47.073 35.6934 48.1965 35.6934C49.1482 35.6934 49.7562 35.1775 49.7562 34.3838C49.7562 33.7488 49.3597 33.2991 48.5666 33.0478L46.9408 32.5451C45.5793 32.1218 44.8788 31.2752 44.8788 30.045C44.8788 28.3915 46.2006 27.1745 47.9982 27.1745C49.9148 27.1745 51.2234 28.3253 51.3291 30.0714H49.7165C49.624 29.1587 48.9763 28.5767 48.0247 28.5767C47.2184 28.5767 46.5707 29.1323 46.5707 29.8466C46.5707 30.4418 46.9276 30.8254 47.6942 31.0635L49.2539 31.5398C50.7079 31.9895 51.4349 32.9287 51.4349 34.3309C51.4349 35.905 50.047 37.0955 48.2229 37.0955Z" fill="currentColor"/>
+<path d="M41.9888 9.97985C41.9888 10.4914 42.3957 10.91 42.9189 10.91C43.4421 10.91 43.8607 10.4914 43.8607 9.97985C43.8607 9.46827 43.4421 9.03809 42.9189 9.03809C42.3957 9.03809 41.9888 9.46827 41.9888 9.97985Z" fill="currentColor"/>
+<path d="M24.6948 25.3714C24.6948 25.883 25.1018 26.3016 25.625 26.3016C26.1482 26.3016 26.5667 25.883 26.5667 25.3714C26.5667 24.8599 26.1482 24.4297 25.625 24.4297C25.1018 24.4297 24.6948 24.8599 24.6948 25.3714Z" fill="currentColor"/>
+</svg>
+
+    <small>Gero žiūrėjimo.<br>Prašome išjungti telefono garsą.</small>
+  </footer>
+</main>
+
+</body>
+</html>
