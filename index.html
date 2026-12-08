@@ -33,7 +33,7 @@ body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);backg
 header{padding:8px 0 40px;margin-top:-56px;position:relative;z-index:1}
 .kicker{font-size:14px;letter-spacing:.02em;color:var(--muted)}
 h1{font-weight:650;font-size:clamp(52px,16vw,84px);line-height:.95;letter-spacing:-.055em;
-  text-transform:lowercase;margin:6px 0 20px}
+  margin:6px 0 20px}
 .facts{display:flex;gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .facts div{flex:1;padding:14px 0}
 .facts div+div{border-left:1px solid var(--rule);padding-left:16px}
@@ -44,9 +44,7 @@ h1{font-weight:650;font-size:clamp(52px,16vw,84px);line-height:.95;letter-spacin
 section{padding:8px 0 44px}
 h2{font-size:14px;font-weight:550;color:var(--muted);letter-spacing:.02em;text-transform:lowercase;margin-bottom:14px}
 .lead{font-size:21px;line-height:1.5;letter-spacing:-.015em;font-weight:400}
-.lead + p{margin-top:16px}
 p{color:rgba(244,250,250,.88)}
-.turn{font-style:italic;color:var(--ink)}
 
 /* quote */
 blockquote{padding:8px 0 8px}
@@ -65,8 +63,6 @@ blockquote cite{display:block;margin-top:18px;font-style:normal;font-size:15px;c
 .who{font-size:14px;color:var(--muted);letter-spacing:.005em}
 .song{font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.25;margin-top:2px}
 .by{font-size:15px;color:rgba(244,250,250,.74)}
-.live{font-style:normal;font-size:12px;font-weight:550;letter-spacing:.02em;color:var(--deep);background:var(--mint);
-  border:0;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:3px}
 
 footer{padding:40px 0 calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);
   display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
@@ -88,25 +84,22 @@ footer small{font-size:13px;color:var(--muted);text-align:right}
     <dl class="facts">
       <div><dt>pradžia</dt><dd>19:00</dd></div>
       <div><dt>trukmė</dt><dd>~1,5 val.</dd></div>
-      <div><dt>pasirodymai</dt><dd>18</dd></div>
     </dl>
   </header>
 
   <section>
     <h2>apie spektaklį</h2>
-    <p class="lead">Kai mokykloje paskelbiama, kad šiemet Kalėdų renginio nebus, vienas mokinys nusprendžia, kad taip tiesiog negali būti.</p>
-    <p>Kupinas ambicijų, bet neturintis nei patirties, nei komandos, nei aiškaus plano, jis ryžtasi imtis to, ko dar niekada nėra daręs – tapti režisieriumi. Tačiau ar užtenka didelės svajonės, kad ja patikėtų ir kiti?</p>
-    <p class="turn" style="margin-top:16px">Galbūt kartais svarbiausia ne tai, kaip pasikeisti, kad taptume verti kitų pripažinimo, o kaip išmokti pažvelgti į save ir pasaulį kitomis akimis.</p>
+    <p class="lead">Kai mokykloje paskelbiama, kad šiemet Kalėdų renginio nebus, vienas mokinys nusprendžia tapti režisieriumi. Bet ar užtenka didelės svajonės, kad ja patikėtų ir kiti?</p>
   </section>
 
   <section class="programme">
     <h2>programa</h2>
     <ol>
-      <li><span class="who">Intro</span><span class="song">Stuku stuku <em class="live">gyvai</em></span><span class="by">Gabrielė Vilkickytė</span></li>
-      <li><span class="who">9 kl. Nordų</span><span class="song">Nepyk <em class="live">gyvai</em></span><span class="by">Mesh</span></li>
+      <li><span class="who">Intro</span><span class="song">Stuku stuku</span><span class="by">Gabrielė Vilkickytė</span></li>
+      <li><span class="who">9 kl. Nordų</span><span class="song">Nepyk</span><span class="by">Mesh</span></li>
       <li><span class="who">6 kl. Šiaurės ašigalio</span><span class="song">Laužai</span><span class="by">Hiperbolė</span></li>
       <li><span class="who">8 kl. Vega žvaigždės</span><span class="song">Oda</span><span class="by">Solo ansamblis</span></li>
-      <li><span class="who">7 kl. H. K. Anderseno</span><span class="song">Žiedai žiedai <em class="live">gyvai</em></span><span class="by">Monika Liu</span></li>
+      <li><span class="who">7 kl. H. K. Anderseno</span><span class="song">Žiedai žiedai</span><span class="by">Monika Liu</span></li>
       <li><span class="who">6 kl. Šiaurės elnių</span><span class="song">Sudijo</span><span class="by">Kamanių šilelis</span></li>
       <li><span class="who">8 kl. Šiaurės vėjų ir 9 kl. Polario</span><span class="song">Stolkeris</span><span class="by">Abudu</span></li>
       <li><span class="who">8 kl. Poliarinių lapių</span><span class="song">Chemija</span><span class="by">Free Finga</span></li>
@@ -116,10 +109,10 @@ footer small{font-size:13px;color:var(--muted);text-align:right}
       <li><span class="who">6 kl. Išmintingųjų haskių</span><span class="song">Apelsinas</span><span class="by">Jauti</span></li>
       <li><span class="who">10 kl. Šiaurės pašvaistės</span><span class="song">You got style</span><span class="by">Skamp</span></li>
       <li><span class="who">7 kl. Šiaurinės žvaigždės</span><span class="song">Šokim šokim</span><span class="by">Superkoloritas</span></li>
-      <li><span class="who">5 kl. Šilta šiaurė</span><span class="song">Vėjo baladė <em class="live">gyvai</em></span><span class="by">Hiperbolė</span></li>
-      <li><span class="who">5 kl. Hygge ir 5 kl. Iglu</span><span class="song">Pasaka be galo <em class="live">gyvai</em></span><span class="by">Saulius Prūsaitis</span></li>
-      <li><span class="who">11–12 kl.</span><span class="song">Tavo svajonė <em class="live">gyvai</em></span><span class="by">Andrius Mamontovas</span></li>
-      <li><span class="who">Finalas</span><span class="song">Vietos pasauly! <em class="live">gyvai</em></span><span class="by">Abudu</span></li>
+      <li><span class="who">5 kl. Šilta šiaurė</span><span class="song">Vėjo baladė</span><span class="by">Hiperbolė</span></li>
+      <li><span class="who">5 kl. Hygge ir 5 kl. Iglu</span><span class="song">Pasaka be galo</span><span class="by">Saulius Prūsaitis</span></li>
+      <li><span class="who">11–12 kl.</span><span class="song">Tavo svajonė</span><span class="by">Andrius Mamontovas</span></li>
+      <li><span class="who">Finalas</span><span class="song">Vietos pasauly!</span><span class="by">Abudu</span></li>
     </ol>
   </section>
 
